@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bienvenido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Botón de cerrar sesión -->
+  <button class="cerrar-sesion" onclick="cerrarSesion()">Cerrar Sesión</button>
+
+  <h1 id="bienvenida"></h1>
+
+  <div class="productos-container">
+    <!-- Producto 1 -->
+    <div class="producto">
+      <h2>Lucerant Security</h2>
+      <p>Antivirus de alta seguridad para proteger tu PC de amenazas modernas.</p>
+      <button onclick="masInfo('Lucerant Security')">Más información</button>
+      <button onclick="descargarProducto()">Descargar</button>
+    </div>
+
+    <!-- Producto 2 (placeholder) -->
+    <div class="producto">
+      <h2>Próximamente...</h2>
+      <p>Un nuevo producto en desarrollo que pronto estará disponible.</p>
+      <button disabled>Muy pronto</button>
+    </div>
+  </div>
+
+  <p id="resultado"></p>
+
+  <script src="home.js"></script>
+</body>
+</html>
